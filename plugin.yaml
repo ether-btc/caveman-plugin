@@ -1,7 +1,7 @@
 name: caveman-compression
-version: 0.1.0
-description: "Lightweight text compression via Rust binary (stop-word removal)"
-author: "Nous Research"
+version: 0.1.1
+description: "DEPRECATED 2026-11-06 — retired, not maintained. Was a thin wrapper around an unverified caveman-rs binary; see README.md for the measurements and the replacement."
+author: ether-btc
 kind: standalone
 provides_tools:
   - caveman_compress
